@@ -6,6 +6,7 @@ import Alert from "./components/Alert";
 
 import React,{useState} from 'react'
 
+
 function App() {
   const [mode, setmode] = useState('light');
   const [alert, setAlert] = useState(null);
@@ -35,7 +36,7 @@ function App() {
   return (
     <>
 
-    <Navbar title = "Texter" mode={mode} toggleMode={toggleMode} about = "About" contact = "Contact"/>
+    <Navbar title = "Texterino" mode={mode} toggleMode={toggleMode} about = "About" contact = "Contact"/>
     <Alert alert={alert}/>
    <div className="container my-3" >
     <Textform showAlert={showAlert}  title="Enter your Text" mode={mode}/>
